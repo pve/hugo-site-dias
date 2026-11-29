@@ -13,6 +13,7 @@ notes-closed:
     - "[ ] 'Consolidation is a back-office thing, divergence is a front-office thing'"
     - "[ ] Zero-Trust-as-shared-services-payoff balancing note"
     - "[ ] Resolve redundancy warning: pick EC2 story as primary + one consolidation case (funding-incentive quote) + brief Ford/Apple callback only"
+    - "[ ] P2? (verantwoordelijkheid) — Blinden-en-olifant-analogie als opmaat naar het verdelen van (security-)verantwoordelijkheid: eerst gedeeld vocabulaire, dan de verdeling (sources/archive-2024-ccsk-social-copy.md); alleen het beeld zelf staat als item in essence-digital-infrastructures.md; alternatief: een controls-unit in Act V"
 notes: |
     Verplaatst vanuit `units-notes/unit-12.md` (2026-10-27) — harvest-triage, nog niet
     verwerkt in de proza hieronder. Gewicht klopt nog (120). Book-sequence.md flagt ook
