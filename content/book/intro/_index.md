@@ -3,108 +3,39 @@ date: '2025-03-09T18:53:44Z'
 draft: false
 title: 'Introduction'
 weight: 2
-notes: |
-    Verplaatst vanuit `units-notes/unit-02.md` (2026-10-27) — harvest-triage, nog niet
-    verwerkt in de proza hieronder.
-
-    Live file: `intro/_index.md` (weight 2, published). 6 candidate items. Note:
-    `intro/why-you-should-read.md` was already fully absorbed into `_index.md` in an
-    earlier pass — nothing left to salvage there.
-
-    ## Current state
-
-    Already carries the book's sharpest thesis statement: digital infrastructures at
-    scale rest on a provider/consumer separation plus digitally-enabled automation,
-    producing "a really interesting socio-political economic dynamic" centered on
-    autonomy. Walks through the same-pattern-everywhere argument (internet, social
-    media, marketplaces, shared IT services), previews value/power/risk as the book's
-    three lenses, states what the book is not (a technology book), and closes with
-    "how autonomous can you afford to be?" as the book's central question, plus a "the
-    stakes are real" section naming Maersk/Colonial Pipeline as forthcoming case
-    studies. Strong, already well-organized — the harvest mostly supplies supporting
-    evidence (why this book needs to exist, who reads it, teaching-order validation)
-    rather than new thesis material.
-
-    ## Triage
-
-    **Highly relevant**
-
-    - **"Men weet elkaar niet te vinden... men heeft geen gemeenschappelijke basis"**
-      (people can't find each other, there's no common ground) — Peter's own diagnosis
-      that the gap between teams isn't information but shared vocabulary. This is a
-      strong, concrete reason for the book's own existence and would sit well in the
-      "same pattern, everywhere" or "what this book is not" sections, since it
-      explains *why* a conceptual/vocabulary book (rather than a technical one) is the
-      right response. Lands for both personas: Neil needs the shared vocabulary to
-      argue across the tech/governance boundary, Maria needs it to talk to people
-      outside her own system. (`sources/archive-2025-cloudalignment-scat-course-design.md`)
-    - **Attendee-role distribution data**: roughly three-quarters of the author's own
-      course-takers hold titles like "security consultant," "security manager,"
-      "auditor," or something with "risk" in it, with "assess/validate cloud and IT
-      solutions" the top task. This is real evidence for who the book's practitioner
-      audience actually is — useful, concrete backing for the introduction's implicit
-      claims about its readership, and a natural fit near where the book states what
-      it is (and isn't) for.
-      (`sources/misc-teamprogram-scat2018-faster-innovation.md`)
-    - **Inevitability-of-adoption argument**: "any technology that is sufficiently
-      useful and affordable can hardly be denied... society will often become
-      dependent on it," illustrated with cars and the internet as precedents that
-      became unregulatable-away. This sharpens the introduction's autonomy question by
-      giving it a historical pattern: autonomy erodes not through a single bad
-      decision but through cumulative, individually-reasonable adoption choices.
-      Strong Neil material — it's an argument he can extend into other technology
-      debates (AI adoption, say) rather than a one-off.
-      (`sources/oudemeuk-inevitability-of-cloud.md`)
-
-    **Maybe relevant**
-
-    - **The 5-step course-journey structure** ("incoming cloud!" → "why do we want
-      this?" → "requirements and constraints" → "how does that work these days?" →
-      "what does the future hold?", with weights) — decent teaching-order evidence
-      that the book's own act structure (value → power → risk, roughly) tracks a real
-      pattern the author has taught before. Worth a passing mention as validation, but
-      it's really course-design scaffolding rather than book content; the weights and
-      step names are more useful as background confidence than as something to quote.
-      Cross-ref unit 28 (three ways to go cloud), which shares "why do we want this"
-      territory. (`sources/archive-2025-cloudalignment-scat-course-design.md`)
-    - **Course design philosophy**: obstacles organized into a chronological 5-step
-      journey while acknowledging companies cycle through it repeatedly, likened to
-      the logical-but-cyclical relationship between requirements and code in software
-      development. A nice small analogy, but it's about how to *teach* the material,
-      not something the introduction itself needs to say to the reader. Could be
-      dropped without loss. (`sources/archive-2025-cloudalignment-scat-course-design.md`)
-    - **A visible printed agenda banner** giving a large, initially-chaotic in-person
-      cohort a sense of structure — a classroom-facilitation anecdote, not
-      introduction content. If used anywhere, it belongs in a discussion of how the
-      book itself signposts its structure (e.g. a "how to read this book" note), not
-      in the thesis-setting introduction itself.
-      (`sources/delivery-cae-2017-denhaag-dci-feedback.md`)
-
-    **Hardly relevant**
-
-    - None outright removed — all six items are at least introduction-adjacent — but
-      the two course-design/classroom items above are closer to "evidence the author
-      has taught this well" than "content the introduction should say," so they're a
-      light touch at most.
-
-    ## Cross-unit flags
-
-    - The 5-step course structure and its "why do we want this?" step → also relevant
-      to unit 28 (three ways to go cloud) as teaching-order corroboration.
-    - See also unit 19's candidate-edits note: a re-triaged item — "the compressed
-      digital infrastructure/value/risk/power thesis statement" from
-      `sources/delivery-thenewdigital-2025.md` — was flagged there as a possible fit
-      for unit 2 (or unit 51, Positions of power in IT) but not yet triaged against
-      this unit's own candidate file. Worth a follow-up pass: check whether it
-      sharpens the existing "value, power, and risk: all up for grabs" section here,
-      since the introduction already states that same three-part thesis and this item
-      may be a stronger or more compressed restatement of it.
+notes-closed:
+    - "[ ] P1 (persona, waarom dit boek) — 'Men weet elkaar niet te vinden… geen gemeenschappelijke basis': de kloof is gedeeld vocabulaire, geen informatie — past bij 'The same pattern, everywhere' of 'What this book is not' (sources/archive-2025-cloudalignment-scat-course-design.md)"
+    - "[ ] P1 (persona) — Rolverdeling cursisten: ~3/4 security consultant/manager, auditor of 'risk'-titel; top-taak 'assess/validate cloud and IT solutions' — onderbouwt wie de lezer is (sources/misc-teamprogram-scat2018-faster-innovation.md)"
+    - "[ ] P1 (macht, risico) — Onvermijdelijkheid van adoptie: 'any technology that is sufficiently useful and affordable can hardly be denied…' (auto, internet) — autonomie erodeert door optelsom van redelijke keuzes; scherpt 'How autonomous can you afford to be?' (sources/oudemeuk-inevitability-of-cloud.md)"
+    - "[ ] P2 — Check of de compacte digital-infrastructure/value/risk/power-these uit sources/delivery-thenewdigital-2025.md (gevlagd in unit 19) 'Value, power, and risk: all up for grabs' aanscherpt"
+    - "[ ] P2 — 5-stappen-cursusreis ('incoming cloud!' → … → 'what does the future hold?') als bevestiging van de act-volgorde; hoort ook bij unit 28 (sources/archive-2025-cloudalignment-scat-course-design.md)"
+    - "[ ] P3 — Cursusontwerp-filosofie: chronologische reis die cyclisch doorlopen wordt (vgl. requirements/code); over lesgeven, kan vervallen (zelfde bron)"
+    - "[ ] P3 — Geprinte agenda-banner voor grote cohort; hoort eerder bij een 'how to read this book'-noot dan in de intro (sources/delivery-cae-2017-denhaag-dci-feedback.md)"
+    - "[ ] P2 (facts) — Link kernighan.com niet bevestigd; officiële boekpagina is press.princeton.edu (2e editie 2021)"
+    - "[ ] P2 (facts) — 'Maersk and Colonial Pipeline who were close to not surviving': klopt voor Maersk (NotPetya 2017, herstel via één DC in Ghana), niet voor Colonial (6 dagen stil, ~$4,4M losgeld; impact maatschappelijk, niet existentieel)"
+    - "[ ] P3 (facts, persona) — Afkortingen DNS, CIO, CISO niet uitgelegd; eventueel Simon (bounded rationality) bij 'bounded capabilities'"
+    - "[x] Facts-correcties (Shiffman, webservers, number authorities, 'no map equals the terrain', 'Many companies') — opgelost 2026-11-29: doorgevoerd door auteur"
+notes:
+    - "Verplaatst vanuit units-notes/unit-02.md (2026-10-27); omgezet naar checklist 2026-11-29"
+    - "intro/why-you-should-read.md is al volledig opgenomen in _index.md; niets meer te halen"
+    - "Stand: bevat de scherpste these van het boek (provider/consumer-scheiding + automatisering → sociaal-politiek-economische dynamiek rond autonomie); de harvest levert vooral onderbouwing, geen nieuwe these"
+checks:
+    - "[x] facts 2026-11-29 — 9 findings, 5 opgelost, 3 in notes-closed"
+    - "[ ] flow"
+    - "[ ] persona"
+    - "[ ] tone"
+    - "[ ] unusual"
+    - "[ ] campbell"
+    - "[ ] strunk"
+    - "[ ] language"
+    - "[ ] spelling"
+    - "[ ] gender"
 ---
 The internet is a _digital infrastructure at scale_. Let’s unpack that for a moment.
 
 It is _digital_, because it moves bits between devices.
 
-It is _at scale_, because it moves these bits between billions of devices ranging from websites to mobile phones to robot lawn mowers.
+It is _at scale_, because it moves these bits between billions of devices ranging from webservers to mobile phones to robot lawn mowers.
 Estimates are in the tens of billions of devices.
 That boils down to multiple devices per world inhabitant.
 That is impressive technology, but what keeps that together is the _infrastructure_ part of it.
@@ -130,7 +61,7 @@ We are taking the internet as an example of a digital infrastructure because mos
 
 Social media is another example, and one that uses the internet as a component.
 Similarly digital marketplaces are an example.
-In the same way, the internet is also built on many other infrastructures: telecommunications, DNS, Number authorities.
+In the same way, the internet is also built on many other infrastructures: telecommunications, DNS, number authorities.
 In the realm of IT management, there are many more examples of shared services.
 And even though failures in shared services projects are less global headline making, they do impact lots of organizations and their clients.
 
@@ -162,7 +93,7 @@ I am not going to treat all of that, instead I want to bring out some core princ
 This is hardly a book on digital technology, but more on the organizational and societal impact of managing this at scale.
 
 For a better understanding of digital technology I highly recommend Brian Kernighan’s [“Understanding the Digital World”](https://kernighan.com).
-And if you want to have fun while learning how to understand software, I’d highly recommend [“The Nature of Code”](https://natureofcode.com) by Daniel Schiffman.
+And if you want to have fun while learning how to understand software, I’d highly recommend [“The Nature of Code”](https://natureofcode.com) by Daniel Shiffman.
 
 I don’t have final answers to all the questions that I can pose, and I cannot afford to wait until I have them.
 So what you're reading is where my thinking stands today.
@@ -182,7 +113,7 @@ There are so many things and concepts that I just fail to remember or understand
 And yet, that limitation has served me well. 
 It has allowed me to focus on core principles that you may not see if you take in all the richness and idiosyncrasies.
 My limited perspective can serve you as a map.
-And you know that every map is not equal to the terrain it covers.
+And you know that no map equals the terrain it covers.
 In fact, the purpose of the map is to extract only the most relevant features of the terrain.
 How good a map is, judgement on the quality of the map is not objective. It is dependent on what you use the map for.
 A railroad map is close to useless if you navigate by car or boat.
@@ -212,7 +143,7 @@ That is what this book is about.
 ## The stakes are real, and so is your role
 
 Digital infrastructures, and information technology at large, have moved from a fringe niche technology to becoming an essential part of modern life.
-Most companies would go belly up in weeks, if not days, if their digital infrastructures would fail.
+Many companies would go belly up in weeks, if not days, if their digital infrastructures would fail.
 Later we'll look at big companies such as Maersk and Colonial Pipeline who were close to not surviving large cyberattacks.
 We'll also look at how society and elections are influenced through cyber attacks.
 
