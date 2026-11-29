@@ -6,6 +6,7 @@ author: Peter van Eijk
 weight: 5
 notes-closed:
     - "[x] No units-notes harvest file exists for this unit (act opener) — nothing to move, checklist empty by design"
+    - "[ ] P2? (belofte aan lezer) — Opener belooft 'The next few pages answer that, in a single afternoon'; lunch-spain.md geeft hypotheses ('There are a few hypotheses…', 'My hypotheses are…'), geen antwoord — belofte afzwakken of antwoord in lunch-spain scherper maken (bijvangst notes-triage 2026-11-29)"
 ---
 
 You are standing on infrastructure you never chose.
