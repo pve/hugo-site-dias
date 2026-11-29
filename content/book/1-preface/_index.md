@@ -76,9 +76,10 @@ The two main reasons for that, as I look back on those years now, are that the f
 
 Instead I wrote smaller pieces from time to time, as well as lots of educational materials, triggered by a need from my learners.
 
-I did try to create a larger, organized collection of knowledge, and even had a basic taxonomy in place and raw input. But the dynamics of my professional life continuously outpaced my plans to turn it into a book.
+I did try to create a larger, organized collection of knowledge, and even had a basic taxonomy in place, and raw input. But the dynamics of my professional life continuously outpaced my plans to turn it into a book.
 
-I have occupied myself with IT for over half a century now, most of that in a professional capacity. For a substantial part of that time, I have been searching for some focus. It took me until the turn of the millennium to finally get an expression of that in the form of a professional branding statement. It was an interesting process to come up with the following:
+I have occupied myself with IT for over half a century now, most of that in a professional capacity.
+For a substantial part of that time, I have been searching for some focus. It took me until the turn of the millennium to finally get an expression of that in the form of a professional branding statement. It was an interesting process to come up with the following:
 
 > _Peter van Eijk is an innovative ICT strategist who makes connections between business, people, and technology. With wit and confrontation he guides you to new approaches. He is inimitably hardcore Internet-oriented, yet never forgets that communication is between people, not machines._
 
@@ -93,7 +94,9 @@ But all good things come to an end.
 
 Technology develops in waves, is never stable, and cloud computing is now mainstream. I feel that this is one of the causes of the demise of my training business, which happened during and after the COVID-19 pandemic.
 
-At the same time, this adoption of more IT in general, and more cloud computing in particular, in businesses worldwide has raised the stakes. IT is becoming essential to many businesses. Marc Andreesen's 2011 essay "Why Software is Eating the World" already outlined why many businesses are effectively IT and software businesses. A decade later this has only become more true. And current day geopolitical tensions are spilling over to the digital domain in many different ways. There is no lack of importance in being able to navigate this space.
+At the same time, this adoption of more IT in general, and more cloud computing in particular, in businesses worldwide has raised the stakes. IT is becoming essential to many businesses.
+AI has only brought this to the next level.
+Marc Andreesen's 2011 essay "Why Software is Eating the World" already outlined why many businesses are effectively IT and software businesses. A decade later this has only become more true. And current day geopolitical tensions are spilling over to the digital domain in many different ways. There is no lack of importance in being able to navigate this space.
 
 How to make sense of this, and how to position myself in a new and helpful way then became my question of urgency.
 Obviously, understanding of technology and business has an important role in this, but it became increasingly clear to me that power dynamics are another important key element to mapping the development of IT, its value, and its risks.
@@ -102,15 +105,14 @@ The idea of more writing came back.
 
 No longer constrained by my focus on cloud security, I felt liberated to review some of the earlier writing I had done in this light. I also allowed myself to let go of aiming for the "final answer", and instead see writing as a tool to understanding. "Writing to Learn" by William Zinsser was inspirational for that. And AI chatbots turned out to be a good tool for externalizing my inner critic, so it no longer interfered so much with getting all these ideas out of my head, and into the public light.
 
-Still, I don't see this book finished soon. At the same time, I am working to make every draft useful to its intended audience.
-
 For decades people have trusted me to help them and their teams be more successful in their handling of IT. In these writings I try to open up my mental toolbox for that.
 Scientific rigor isn't my main objective, though I try to make clear what my assumptions are. I am more a conceptual pragmatist. Can we make something that works and is useful, and do so by applying some universal truths? I also strive to make that set of concepts simple and powerful.
 I am assuming that you will find that toolbox very relevant in your role, and that you may not have had a formal education in any of the areas that I outlined above. In the introduction of the book you'll find more elaboration of that.
 
 I sure hope you find it useful.
 
-A bit of warning.
+### A bit of warning.
+
 As this book covers many diverse topics and bridges many disciplines, it is hard to find a common baseline of knowledge and understanding that most readers have.
 In my courses I have found that my participants lean towards one of those disciplines, and are happy to learn about the others.
 Consequently, there are units in this book that you will find a meaningful extension of your understanding, and units that have content that feels so trivial to you that it is almost insulting.

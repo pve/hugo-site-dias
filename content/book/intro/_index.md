@@ -118,7 +118,7 @@ These two together give a really interesting socio-political economic dynamic.
 At its core, it is about how much *autonomy* each actor is willing to claim,
 or let go of, as the case may be.
 
-And that's what you need to understand if you want your shared service to keep operating - or if you don't want it to operate, but that's a different story.
+And that's what you need to understand if you want a shared service to keep operating - or if you don't want it to operate, but that's a different story.
 
 Better understanding digital infrastructures at scale allows us to better navigate the digital world at large.
 
