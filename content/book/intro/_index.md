@@ -4,32 +4,23 @@ draft: false
 title: 'Introduction'
 weight: 2
 notes-closed:
-    - "[ ] P1 (persona, waarom dit boek) — 'Men weet elkaar niet te vinden… geen gemeenschappelijke basis': de kloof is gedeeld vocabulaire, geen informatie — past bij 'The same pattern, everywhere' of 'What this book is not' (sources/archive-2025-cloudalignment-scat-course-design.md)"
-    - "[ ] P1 (persona) — Rolverdeling cursisten: ~3/4 security consultant/manager, auditor of 'risk'-titel; top-taak 'assess/validate cloud and IT solutions' — onderbouwt wie de lezer is (sources/misc-teamprogram-scat2018-faster-innovation.md)"
-    - "[ ] P1 (macht, risico) — Onvermijdelijkheid van adoptie: 'any technology that is sufficiently useful and affordable can hardly be denied…' (auto, internet) — autonomie erodeert door optelsom van redelijke keuzes; scherpt 'How autonomous can you afford to be?' (sources/oudemeuk-inevitability-of-cloud.md)"
-    - "[ ] P2 — Check of de compacte digital-infrastructure/value/risk/power-these uit sources/delivery-thenewdigital-2025.md (gevlagd in unit 19) 'Value, power, and risk: all up for grabs' aanscherpt"
-    - "[ ] P2 — 5-stappen-cursusreis ('incoming cloud!' → … → 'what does the future hold?') als bevestiging van de act-volgorde; hoort ook bij unit 28 (sources/archive-2025-cloudalignment-scat-course-design.md)"
-    - "[ ] P3 — Cursusontwerp-filosofie: chronologische reis die cyclisch doorlopen wordt (vgl. requirements/code); over lesgeven, kan vervallen (zelfde bron)"
-    - "[ ] P3 — Geprinte agenda-banner voor grote cohort; hoort eerder bij een 'how to read this book'-noot dan in de intro (sources/delivery-cae-2017-denhaag-dci-feedback.md)"
-    - "[ ] P2 (facts) — Link kernighan.com niet bevestigd; officiële boekpagina is press.princeton.edu (2e editie 2021)"
-    - "[ ] P2 (facts) — 'Maersk and Colonial Pipeline who were close to not surviving': klopt voor Maersk (NotPetya 2017, herstel via één DC in Ghana), niet voor Colonial (6 dagen stil, ~$4,4M losgeld; impact maatschappelijk, niet existentieel)"
-    - "[ ] P3 (facts, persona) — Afkortingen DNS, CIO, CISO niet uitgelegd; eventueel Simon (bounded rationality) bij 'bounded capabilities'"
+    - "[ ] P1? (persona, waarom dit boek) — 'Men weet elkaar niet te vinden… geen gemeenschappelijke basis': de kloof is gedeeld vocabulaire, geen informatie — past bij 'The same pattern, everywhere' of 'What this book is not' (sources/archive-2025-cloudalignment-scat-course-design.md)"
+    - "[ ] P1? (persona) — Rolverdeling cursisten: ~3/4 security consultant/manager, auditor of 'risk'-titel; top-taak 'assess/validate cloud and IT solutions' — onderbouwt wie de lezer is (sources/misc-teamprogram-scat2018-faster-innovation.md)"
+    - "[ ] P1? (macht, risico) — Onvermijdelijkheid van adoptie: 'any technology that is sufficiently useful and affordable can hardly be denied…' (auto, internet) — autonomie erodeert door optelsom van redelijke keuzes; scherpt 'How autonomous can you afford to be?' (sources/oudemeuk-inevitability-of-cloud.md)"
+    - "[ ] P2? — Check of de compacte digital-infrastructure/value/risk/power-these uit sources/delivery-thenewdigital-2025.md (gevlagd in unit 19) 'Value, power, and risk: all up for grabs' aanscherpt"
+    - "[ ] P2? — 5-stappen-cursusreis ('incoming cloud!' → … → 'what does the future hold?') als bevestiging van de act-volgorde; hoort ook bij unit 28 (sources/archive-2025-cloudalignment-scat-course-design.md)"
+    - "[ ] P3? — Cursusontwerp-filosofie: chronologische reis die cyclisch doorlopen wordt (vgl. requirements/code); over lesgeven, kan vervallen (zelfde bron)"
+    - "[ ] P3? — Geprinte agenda-banner voor grote cohort; hoort eerder bij een 'how to read this book'-noot dan in de intro (sources/delivery-cae-2017-denhaag-dci-feedback.md)"
+    - "[ ] P2? (facts) — Link kernighan.com niet bevestigd; officiële boekpagina is press.princeton.edu (2e editie 2021)"
+    - "[ ] P2? (facts) — 'Maersk and Colonial Pipeline who were close to not surviving': klopt voor Maersk (NotPetya 2017, herstel via één DC in Ghana), niet voor Colonial (6 dagen stil, ~$4,4M losgeld; impact maatschappelijk, niet existentieel)"
+    - "[ ] P3? (facts, persona) — Afkortingen DNS, CIO, CISO niet uitgelegd; eventueel Simon (bounded rationality) bij 'bounded capabilities'"
     - "[x] Facts-correcties (Shiffman, webservers, number authorities, 'no map equals the terrain', 'Many companies') — opgelost 2026-11-29: doorgevoerd door auteur"
 notes:
     - "Verplaatst vanuit units-notes/unit-02.md (2026-10-27); omgezet naar checklist 2026-11-29"
     - "intro/why-you-should-read.md is al volledig opgenomen in _index.md; niets meer te halen"
     - "Stand: bevat de scherpste these van het boek (provider/consumer-scheiding + automatisering → sociaal-politiek-economische dynamiek rond autonomie); de harvest levert vooral onderbouwing, geen nieuwe these"
 checks:
-    - "[x] facts 2026-11-29 — 9 findings, 5 opgelost, 3 in notes-closed"
-    - "[ ] flow"
-    - "[ ] persona"
-    - "[ ] tone"
-    - "[ ] unusual"
-    - "[ ] campbell"
-    - "[ ] strunk"
-    - "[ ] language"
-    - "[ ] spelling"
-    - "[ ] gender"
+    - "facts 2026-11-29 body:5fcca7b — 9 findings, 5 opgelost, 3 in notes-closed"
 ---
 The internet is a _digital infrastructure at scale_. Let’s unpack that for a moment.
 
