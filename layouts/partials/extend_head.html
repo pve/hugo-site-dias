@@ -13,3 +13,4 @@
   });
 </script>
 {{ end }}
+{{ if or .IsHome (eq .RelPermalink "/book/") }}{{ partial "book-jsonld.html" . }}{{ end }}

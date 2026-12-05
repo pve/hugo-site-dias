@@ -1,0 +1,47 @@
+{{- /*
+  Structured data for the book and its author (schema.org Book + Person).
+  Included from extend_head.html on the homepage and /book/ only.
+  Invisible on the page; read by search engines.
+  Edition 1 was published as "Digital Power"; the work is now titled "Digital Promises".
+  Add new editions to workExample. Add profile URLs to the Person's sameAs.
+*/ -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://digitalinfrastructures.nl/#author",
+      "name": "Peter van Eijk",
+      "alternateName": "Peter H van Eijk",
+      "url": "https://digitalinfrastructures.nl/",
+      "sameAs": [
+        "https://www.linkedin.com/in/pveijk/"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://digitalinfrastructures.nl/book/#book",
+      "name": "Digital Promises",
+      "alternativeHeadline": "How digital infrastructures at scale lead to value, power, and risk",
+      "url": "https://digitalinfrastructures.nl/book/",
+      "inLanguage": "en",
+      "author": { "@id": "https://digitalinfrastructures.nl/#author" },
+      "workExample": [
+        {
+          "@type": "Book",
+          "name": "Digital Power: How Digital Infrastructures at Scale Lead to Value, Power, and Risk",
+          "bookEdition": "1",
+          "bookFormat": "https://schema.org/Paperback",
+          "isbn": "9798289319166",
+          "datePublished": "2025-06-27",
+          "numberOfPages": 124,
+          "inLanguage": "en",
+          "author": { "@id": "https://digitalinfrastructures.nl/#author" },
+          "url": "https://www.amazon.com/dp/B0FG1NPWLL"
+        }
+      ]
+    }
+  ]
+}
+</script>
