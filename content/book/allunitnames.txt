@@ -5,6 +5,7 @@ act1-foundations/applications.md
 act1-foundations/cloudcomputing.md
 act1-foundations/customer-service.md
 act1-foundations/deployment-diagrams.md
+act1-foundations/digital-inf-ai.md
 act1-foundations/elements-of-digitalinfrastructures.md
 act1-foundations/essence-digital-infrastructures.md
 act1-foundations/execution-environments.md
@@ -23,18 +24,17 @@ act2-value/intro-to-value.md
 act2-value/non-monetary.md
 act2-value/prisoners-dilemma.md
 act2-value/promise-theory-services.md
-act2-value/stopping-senseless-sprawl-of-private-clouds.md
 act2-value/three-ways-to-go-cloud.md
 act2-value/value-in-process-improvement.md
 act2-value/value-of-information.md
 act3-delegation/_index.md
 act3-delegation/ai-roles.md
 act3-delegation/ai-voice.md
+act3-delegation/automate-or-die-capacity-planning.md
 act3-delegation/automation-business-case.md
 act3-delegation/brief-llm-tool.md
 act3-delegation/control-feedback.md
 act3-delegation/dhcp-automation.md
-act1-foundations/digital-inf-ai.md
 act3-delegation/intro-to-change-control.md
 act3-delegation/promise-to-update.md
 act3-delegation/technical-meta-model.md

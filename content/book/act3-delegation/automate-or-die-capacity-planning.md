@@ -2,9 +2,10 @@
 title: 'Automate or die: a capacity planner''s rules'
 draft: false
 date: '2012-02-01T07:21:00'
-weight: 725
+weight: 375
 aliases:
 - "/book/act2-value/stopping-senseless-sprawl-of-private-clouds/"
+- "/book/act5-risk/automate-or-die-capacity-planning/"
 ---
 
 Even in a cloud world, reducing server count is a lofty goal in itself.

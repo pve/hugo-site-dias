@@ -4,6 +4,10 @@ date: '2018-05-03T13:54:48'
 draft: false
 weight: 732
 notes: |
+    Besluit 2026-12-02 (sessie "shuffle", balans Act V): niet verplaatsen, maar samenvoegen met new-skills-needed.md (weight 733) tot één unit van ~600-700 woorden.
+    Reden: beide hebben dezelfde stelling (niet-technische professionals moeten cloud begrijpen), dezelfde supply-chain/contractgrens-redenering en dezelfde "te belangrijk om aan technici over te laten"-slotgedachte.
+    Verhuizing naar Act III (profession-changes) is bekeken en afgewezen: die unit gaat over AI-coding (coder vs engineer), een ander onderwerp.
+    Behoud hier: de shared-responsibility-vraag ("wie patcht het OS bij IaaS?") en het citaat van de juridische cursist.
     Reordered 2026 (Act V flow review): pulled out of the old 72/72a/72b/72c controls-cluster, now paired with 78 (new-skills-needed) as a skills sub-cluster, right after DaRiCo (69) and before the opschalen cluster (68/70/73).
     Reason: this unit's real thesis is lawyer/procurement skills, not "contracts as controls" — it never needed to sit immediately next to Controls (72).
     Open: rewrite the opening so it bridges from DaRiCo/skills rather than implicitly assuming the reader just came from 72's control-as-promise framing.

@@ -4,6 +4,11 @@ draft: false
 title: 'New skills needed'
 weight: 733
 notes: |
+    Besluit 2026-12-02 (sessie "shuffle", balans Act V): samenvoegen met lawyers-need-understand-tech.md (weight 732) tot één unit van ~600-700 woorden.
+    Schrappen: sectie "What is technology architecture?" (resource pooling, virtualization, APIs). Dat staat al in act1-foundations/cloudcomputing.md en is dubbel.
+    Behoud: "Beyond the company boundary" (problemen worden tussen bedrijven opgelost, niet bij de eigen CTO) en de CCSK/CCSP-context.
+    Verhuizing naar Act III (profession-changes) is bekeken en afgewezen: die unit gaat over AI-coding, een ander onderwerp.
+    Let op bij het samenvoegen: de bestaande notes hieronder (retitel naar cloud-general, forward-pointer naar AI-units 74/75) blijven open.
     Reordered 2026 (Act V flow review): paired with 72c (lawyers-need-understand-tech) as a skills sub-cluster, right after DaRiCo (69), before the opschalen cluster (68/70/73) and before AI (74/75).
     Scope is mostly cloud-general skills, not AI-specific — consider retitling to make that explicit, since AI (74/75) now reads as a later, deeper-dive application of the same skills gap, not a restatement.
     Add a forward-pointer to 74/75 (AI) at the close, naming it as the next, sharper instance of this gap.
