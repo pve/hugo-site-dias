@@ -1,5 +1,5 @@
 ---
-date: '2025-07-31T12:30:29Z'
+date: '2026-12-07T00:00:00Z'
 draft: false
 title: 'Games of value and power'
 weight: 240

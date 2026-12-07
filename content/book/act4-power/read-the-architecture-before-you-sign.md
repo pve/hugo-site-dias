@@ -1,5 +1,5 @@
 ---
-date: '2025-05-02T08:07:42Z'
+date: '2026-12-07T00:00:00Z'
 draft: false
 title: 'Read the architecture before you sign'
 weight: 555
