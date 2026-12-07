@@ -25,7 +25,7 @@ notes-closed:
     - "[ ] OpenAI 'jump host' incident as security-flavored capstone diagram (added 2026-08-02)"
     - "[ ] Resolve redundancy warning: one bank-diagram telling, one ownership-checklist statement, one clean CI/CD pipeline sketch — not six"
 notes: |
-    "Automated deployment", "Cloud deployments" and "CI/CD" moved to act3-delegation/mapping-the-updates on 2026-12-07.
+    "Automated deployment", "Cloud deployments" and "CI/CD" moved to act3-delegation/mapping-automatic-deployments on 2026-12-07.
     The closing paragraph on combining diagrams moved with them; check whether this unit needs an ending.
     Verplaatst vanuit `units-notes/unit-14.md` (2026-10-27) — harvest-triage, nog niet
     verwerkt in de proza hieronder. Gewicht klopt nog (140). Book-sequence.md flagt dit

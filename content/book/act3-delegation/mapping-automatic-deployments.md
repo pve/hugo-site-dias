@@ -1,17 +1,14 @@
 ---
 date: '2026-12-07T00:00:00Z'
 draft: false
-title: 'Mapping the updates'
+title: 'Mapping automatic deployments'
 weight: 395
 notes: |
     Split from act1-foundations/deployment-diagrams on 2026-12-07.
-    Needs its own opening: the text assumes the reader just saw the earlier diagrams and the manifestation relation is introduced here.
     The closing paragraph on combining diagrams may belong in deployment-diagrams.
 ---
 
-### Automated deployment
-
-Let’s move into slightly more advanced cases of deployment. It is pretty common these days to automate the deployment of software on any given machine. That has many advantages in terms of reproducibility, maintainability, and ease of upgrade. And that also comes with security benefits. However, it does require additional software and deployment components to get this going. That is because there are many more moving parts in this type of IT architecture.
+It is pretty common these days to automate the deployment of software on any given machine. That has many advantages in terms of reproducibility, maintainability, and ease of upgrade. And that also comes with security benefits. However, it does require additional software and deployment components to get this going. That is because there are many more moving parts in this type of IT architecture.
 
 For example, you need some kind of machine to deploy from, and a machine or environment to deploy to. You also need some technology to remotely deploy and configure the software. A popular tool for that these days is Ansible. Instead of typing commands on the command line, or clicking in a user interface, the configuration of the target machine is the result of a script that is executed. We say that this script is then ‘manifested’ into the target environment. As a side note, the word manifest originates from shipping, where it describes a document that lists the cargo items that are to be on the ship.
 

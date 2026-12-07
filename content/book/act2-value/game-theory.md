@@ -150,7 +150,6 @@ Before cloud computing existed, IT resources went to the departments that were m
 not necessarily the departments and applications that needed it most or had the best use for it.
 As we saw in [shared services lead to conflicts](/book/act1-foundations/shared-service-conflict/), budget and politics often decide who gets the resources.
 
-
 Once you measure resources, you can control them better,
 for example through quota and money.
 Let's focus on control through money.

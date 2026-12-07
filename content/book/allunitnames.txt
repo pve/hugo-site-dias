@@ -27,7 +27,7 @@ act2-value/promise-theory-services.md
 act2-value/three-ways-to-go-cloud.md
 act2-value/value-in-process-improvement.md
 act2-value/value-of-information.md
-act3-delegation/mapping-the-updates.md
+act3-delegation/mapping-automatic-deployments.md
 act3-delegation/_index.md
 act3-delegation/ai-roles.md
 act3-delegation/ai-voice.md

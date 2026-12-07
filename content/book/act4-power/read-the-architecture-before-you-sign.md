@@ -8,7 +8,7 @@ aliases:
     - /book/act5-risk/new-skills-needed/
 notes: |
     Merged on 2026-12-07 from lawyers-need-understand-tech and new-skills-needed, moved from Act V to Act IV.
-    Texts are placed one after the other, not yet edited into one; the section "What is technology architecture?" was dropped.
+    Texts are placed one after the other, not yet edited into one; the section "What is technology architecture?" was dropped, except three points restored before "Beyond the company boundary" (little new technology, APIs and identity make the supply chain, hundreds of suppliers).
     Bridge: buck-stops builds the escalation ladder and governance-example shows it working inside one company; here the ladder ends: between companies there is no one to escalate to, only a contract arranged in advance.
 
     Older notes, lawyers-need-understand-tech:
@@ -55,6 +55,11 @@ These bodies of knowledge cover a lot of ground, and most of it is related to di
 
 My students come from many different backgrounds, each bringing with them a unique set of experiences that color their understanding of the way the cloud is managed and controlled.
 This is the reality in practice, because secure cloud adoption is a team sport where diverse backgrounds count in order to reduce the risk to organizations.
+
+Cloud computing, in my opinion, does not have that much new technology. Most of the technology we have today was already in existence before the advent of cloud computing.
+
+Technologies such as APIs and federated identity management allow the cloud to be made up of a lot of collaborating independent companies. This helps create an IT supply chain.
+Your average company has hundreds of SaaS suppliers who in turn use hundreds of other cloud companies to help them deliver their services.
 
 ### Beyond the company boundary
 
