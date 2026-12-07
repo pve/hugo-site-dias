@@ -135,7 +135,7 @@ That is what this book is about.
 
 Digital infrastructures, and information technology at large, have moved from a fringe niche technology to becoming an essential part of modern life.
 Many companies would go belly up in weeks, if not days, if their digital infrastructures would fail.
-Later we'll look at big companies such as Maersk and Colonial Pipeline who were close to not surviving large cyberattacks.
+Later we'll look at big companies such as Maersk which was close to not surviving a large cyberattack.
 We'll also look at how society and elections are influenced through cyber attacks.
 
 What I write about in this book is shaped by the conversations I had with many people.
