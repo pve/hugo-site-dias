@@ -2,7 +2,13 @@
 date: '2025-05-05T10:18:17Z'
 draft: false
 title: 'What is trust'
-weight: 670
+weight: 405
+aliases:
+    - /book/act5-risk/what-is-trust/
+notes: |
+    Moved from Act V to Act III on 2026-12-07.
+    Bridge needed from updates and pipelines to trust.
+    Refers forward to Delegation Domino (Act IV, promise-multiparty).
 ---
 
 Trust is an essential element in any collaboration.

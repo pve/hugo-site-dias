@@ -27,6 +27,7 @@ act2-value/promise-theory-services.md
 act2-value/three-ways-to-go-cloud.md
 act2-value/value-in-process-improvement.md
 act2-value/value-of-information.md
+act3-delegation/mapping-the-updates.md
 act3-delegation/_index.md
 act3-delegation/ai-roles.md
 act3-delegation/ai-voice.md
@@ -63,14 +64,13 @@ act5-risk/digital-autonomy-the-risks.md
 act5-risk/guide-autonomy-resilience.md
 act5-risk/how-my-site-got-hacked.md
 act5-risk/intro-to-risk.md
-act5-risk/lawyers-need-understand-tech.md
+act4-power/read-the-architecture-before-you-sign.md
 act5-risk/lean-risk.md
 act5-risk/mitigation.md
-act5-risk/new-skills-needed.md
 act5-risk/querying-ai-risk.md
 act5-risk/retrofitting-zero-trust-existing-application.md
 act5-risk/uneasy-compliance-risk.md
-act5-risk/what-is-trust.md
+act3-delegation/what-is-trust.md
 act5-risk/who-suffers.md
 index/_index.md
 intro/_index.md

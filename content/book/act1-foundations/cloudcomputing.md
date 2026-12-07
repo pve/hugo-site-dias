@@ -324,30 +324,10 @@ storage, processing, bandwidth, and active user accounts). Resource usage can be
 monitored, controlled, and reported, providing transparency for both the provider and
 consumer of the utilized service.
 
-If nobody pays for what they are using, they will hoard everything they can lay their hands on.
-Before cloud computing existed, IT resources went to the departments that were most savvy in budget discussions,
-not necessarily the departments and applications that needed it most or had the best use for it.
-I discuss these governance issues in more detail elsewhere.
-
-The promise of measure service is that you pay for what you use, or more specifically, you pay for what is *valuable* to you.
-That is why some services are priced by the account: the more users you have, the more valuable the service becomes.
-Think of email as an example.
-
-More simply, an infrastructure service does not charge you for the storage box, but only for the part that you are using.
-
-This is different from the cost structure of the provider.
-For the provider, the number of email accounts is not a cost driver.
-Instead the storage of mailboxes is, as well as the number of messages processed.
-Again, the difference between cost and value is taken up by the provider as profit or loss (as the case may be).
-
-Setting prices like these can be complicated.
-One approach that works quite often is to consider pricing and consumption as a game.
-The moves of the providers are not just setting the prices, they also set the dimensions, e.g. charge per user or charge for consumption.
-The consumer can primarily accept or reject the pricing, based on the payoffs they are getting.
-In a business context the payoff is closely tied to the business benefit.
-
-The NIST definition tries to not talk about money, but instead talks of control.
-Money is a form of control, but inside an organization there are other forms of control, such as quota.
+Measured service drastically changes the relationship between consumer and provider.
+Historically, the consumer would do a one-time purchase of capacity.
+With cloud computing it becomes an invoiced subscription.
+And that subscription now changes the game between consumer and provider, as I will talk about in [games of value and power](/book/act2-value/game-theory).
 
 ### Wrap up
 

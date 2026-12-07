@@ -141,6 +141,37 @@ The move is to automate, or not.
 
 This is a classic investment game. Do I invest in something, such as buying a server, and getting the payoff of low usage costs, or rent a cloud server, and have the payoff of not spending a lot of money upfront?
 
+### Measured service and pricing
+
+One of NIST's five essential characteristics of cloud computing is measured service, and it changes the power dynamics in IT governance.
+
+If nobody pays for what they are using, they will hoard everything they can lay their hands on.
+Before cloud computing existed, IT resources went to the departments that were most savvy in budget discussions,
+not necessarily the departments and applications that needed it most or had the best use for it.
+As we saw in [shared services lead to conflicts](/book/act1-foundations/shared-service-conflict/), budget and politics often decide who gets the resources.
+
+
+Once you measure resources, you can control them better,
+for example through quota and money.
+Let's focus on control through money.
+
+The promise of measured service is that you pay for what you use, or more specifically, you pay for what is *valuable* to you.
+That is why some services are priced by the account: the more users you have, the more valuable the service becomes.
+Think of email as an example of that.
+
+This is different from the cost structure of the provider.
+For the provider, the number of email accounts is not a cost driver.
+Instead the storage of mailboxes is, as well as the number of messages processed.
+This difference between cost and value based prices is taken up by the provider as profit or loss (as the case may be).
+
+Setting prices like these can be complicated.
+One approach that works quite often is to consider pricing and consumption as a game.
+The moves of the providers are not just setting the prices, they also set the dimensions, e.g. charge per user or charge for consumption.
+The consumer can primarily accept or reject the pricing, based on the payoffs they are getting.
+In a business context the payoff is closely tied to the business benefit.
+
+### The power game
+
 Understanding the games being played also helps understanding how power flows, because it shows how decisions by actors (moves by players) lead to outcomes such as benefits and costs.
 Game theory shows that benefits are not always reaped by those who can influence them.
 
@@ -165,3 +196,4 @@ And often, regulators step in to keep switching costs down, in order to protect 
 Phone number portability is an example regulatory move.
 
 We will dive into switching costs in a later unit.
+
