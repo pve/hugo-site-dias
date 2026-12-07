@@ -1,7 +1,7 @@
 ---
 date: '2026-07-23T00:00:00Z'
 draft: true
-title: 'Migration, not greenfield'
+title: 'Migration, not greenfield - draft'
 weight: 820
 ---
 

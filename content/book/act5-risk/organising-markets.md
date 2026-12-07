@@ -1,7 +1,7 @@
 ---
 date: '2026-07-23T00:00:00Z'
 draft: true
-title: 'Organizing markets for digital services'
+title: 'Organizing markets for digital services (draft)'
 weight: 830
 ---
 

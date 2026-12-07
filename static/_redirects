@@ -22,8 +22,10 @@
 # act-opener.md -> actN-opener.md rename (2026-08-06, "openers" commit)
 /book/act2-value/act-opener/       /book/act2-value/act2-opener/       301
 /book/act3-delegation/act-opener/  /book/act3-delegation/act3-opener/  301
-/book/act4-power/act-opener/       /book/act4-power/act4-opener/       301
-/book/act5-risk/act-opener/        /book/act5-risk/act5-opener/        301
+/book/act4-power/act-opener/       /book/act4-power/                   301
+/book/act4-power/act4-opener/      /book/act4-power/                   301
+/book/act5-risk/act-opener/        /book/act5-risk/                    301
+/book/act5-risk/act5-opener/       /book/act5-risk/                    301
 
 # Leaf-bundle index pages (excluded from the per-file list below since their
 # basename "index.md" collides across folders)
@@ -69,7 +71,8 @@
 /book/diginfra/image.png  /book/act1-foundations/image.png  301
 /book/power/international-actors/  /book/act4-power/international-actors/  301
 /book/power/intro-power/  /book/act4-power/intro-power/  301
-/book/change/intro-to-change-control/  /book/act3-delegation/intro-to-change-control/  301
+/book/change/intro-to-change-control/  /book/act3-delegation/  301
+/book/act3-delegation/intro-to-change-control/  /book/act3-delegation/  301
 /book/risk/intro-to-risk/  /book/act5-risk/intro-to-risk/  301
 /book/value/intro-to-value/  /book/act2-value/intro-to-value/  301
 /book/power/janvandijk.txt  /book/act4-power/janvandijk.txt  301

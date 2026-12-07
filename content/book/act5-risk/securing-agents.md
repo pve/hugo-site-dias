@@ -1,7 +1,7 @@
 ---
 date: '2026-07-23T00:00:00Z'
 draft: true
-title: "Securing agents you don't fully control"
+title: "Securing agents you don't fully control - draft"
 weight: 750
 ---
 

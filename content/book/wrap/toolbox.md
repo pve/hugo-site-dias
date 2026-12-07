@@ -1,7 +1,7 @@
 ---
 date: '2026-07-23T00:00:00Z'
 draft: true
-title: 'The toolbox'
+title: 'The toolbox - draft'
 weight: 865
 ---
 
