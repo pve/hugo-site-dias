@@ -7,6 +7,8 @@ aliases:
     - /book/act5-risk/lawyers-need-understand-tech/
     - /book/act5-risk/new-skills-needed/
 notes: |
+    Loose end (shuffle 2026-12-07): still opens with "Cloud is too important to leave to technical people"; put the no-one-to-escalate-to thought up front.
+    Loose end (shuffle 2026-12-07): "Cloud computing ... not that much new technology" follows the paragraph on students without a lead-in.
     Merged on 2026-12-07 from lawyers-need-understand-tech and new-skills-needed, moved from Act V to Act IV.
     Texts are placed one after the other, not yet edited into one; the section "What is technology architecture?" was dropped, except three points restored before "Beyond the company boundary" (little new technology, APIs and identity make the supply chain, hundreds of suppliers).
     Bridge: buck-stops builds the escalation ladder and governance-example shows it working inside one company; here the ladder ends: between companies there is no one to escalate to, only a contract arranged in advance.

@@ -7,6 +7,7 @@ aireview: strunk flow
 notes-closed:
     - "[x] Harvest is dun en bijna alles optioneel decoratie — geen must-fix items"
 notes: |
+    Loose end (shuffle 2026-12-07): "difference between cost and value ... profit or loss" does not hold; profit is price minus cost.
     Verplaatst vanuit units-notes/unit-24.md (2026-10-28). Al rijk en goed ontwikkeld;
     harvest (2 items) voegt alleen optionele sierteksten toe.
 

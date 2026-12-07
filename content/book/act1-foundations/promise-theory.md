@@ -12,6 +12,7 @@ notes-closed:
     - "[ ] 'No single supervising authority' as opening/closing frame — promises exist because no one can simply command an autonomous agent"
     - "[ ] Broken-promise root-cause method for data-loss/breach diagnosis, bridging to unit 63"
 notes: |
+    Loose end (shuffle 2026-12-07): sections "IT support is also a service" and "Tool in automation" are candidates to cut (less explaining in Act I).
     Verplaatst vanuit `units-notes/unit-16.md` (2026-10-27) — harvest-triage, nog niet
     verwerkt in de proza hieronder. Gewicht klopt nog (160).
 

@@ -3,6 +3,8 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'Organizing markets for digital services (draft)'
 weight: 830
+notes: |
+    Loose end (shuffle 2026-12-07): possible move to Act IV after dig-autonomy-plays; decide once there is prose.
 ---
 
 <!-- NOTES DRAFT — unit 83 in book-sequence.md; chapter already specified in TODO.md ("organizing markets"). Not prose yet. Renumbered 2026-08-02 from unit 82 (Act V flow review — swapped with migration, now unit 82). -->

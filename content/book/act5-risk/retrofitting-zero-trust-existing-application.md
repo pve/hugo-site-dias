@@ -4,6 +4,8 @@ draft: false
 title: 'Retrofitting Zero Trust on an existing application: an illustration'
 short_title: 'Retrofitting Zero Trust'
 weight: 726
+notes: |
+    Loose end (shuffle 2026-12-07): candidate for the toolbox appendix; controls announces examples, so it also fits here.
 ---
 Zero Trust Architecture is an approach to better cybersecurity. To many, it seems daunting to implement. But it does not have to be hard to start.
 

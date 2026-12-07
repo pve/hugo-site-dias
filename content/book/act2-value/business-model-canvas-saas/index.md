@@ -7,6 +7,7 @@ notes-closed:
     - "[x] Enige substantiële harvest-item (twee-hypothetische-providers-contrast) al bijna verbatim in body verwerkt"
     - "[ ] Buy-vs-rent-framing rond omvangsonzekerheid nog niet verwerkt — optioneel, Netflix-quote dekt al vergelijkbaar punt"
 notes: |
+    Loose end (shuffle 2026-12-07): both canvas units are candidates for the toolbox appendix.
     Verplaatst vanuit units-notes/unit-30.md (2026-10-28). Minimale harvest (2
     items), unit is in essentie compleet relatief tot die harvest.
 

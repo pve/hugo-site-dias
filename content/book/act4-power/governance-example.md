@@ -3,6 +3,8 @@ date: '2025-05-01T11:07:46Z'
 draft: false
 title: 'Governance over IT, an example'
 weight: 550
+notes: |
+    Loose end (shuffle 2026-12-07): the story illustrates buck-stops (escalation inside one company); weak on an uncommon thought.
 ---
 Shared resources can lead to conflicts.
 If the capacity runs out, somebody will feel the pain at the expense of somebody else.

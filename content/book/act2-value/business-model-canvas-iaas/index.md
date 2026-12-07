@@ -11,6 +11,7 @@ notes-closed:
     - "[ ] Cynisch-maar-correcte prijsobservatie ('groei zo snel mogelijk, prijzen zo hoog mogelijk') nog niet verwerkt"
     - "[ ] Buyer/seller-waarde-articulatie-mismatch (Cloud Connect survey) nog niet verwerkt"
 notes: |
+    Loose end (shuffle 2026-12-07): both canvas units are candidates for the toolbox appendix.
     Verplaatst vanuit units-notes/unit-29.md (2026-10-28). Unit is al substantieel
     en actueel; twee harvest-items al zichtbaar in de body verwerkt.
 
