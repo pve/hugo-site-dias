@@ -5,6 +5,10 @@ title: 'Digital autonomy: the actors'
 weight: 600
 aliases:
   - /posts/digital-autonomy-the-actors.md
+notes: |
+    Moved out of the text (2026-12-07), for a future version:
+    That is a big area in itself, which we will dive into with more specific analyses later.
+    Stay tuned.
 ---
 
 Achieving some form of digital autonomy or sovereignty is a [wicked problem](/posts/wicked-2026/), too large to handle in one go.
@@ -103,8 +107,5 @@ In the 1980s there was a commercial market for statistics packages, configuratio
 Most of that is open source now, and that same dynamic is playing out in new fields.
 
 As a final example of non-human actors, look at AI: the models, the agents, the providers, the infrastructure, as well as how some of this is open source.
-That is a big area in itself, which we will dive into with more specific analyses later.
 
 Once we have a clear overview of the relevant actors, we can look at their autonomy, interdependence, and the power plays they can get into.
-
-Stay tuned.

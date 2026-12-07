@@ -3,6 +3,9 @@ date: '2025-03-22T17:56:43Z'
 draft: false
 title: 'Systematically applying technology'
 weight: 380
+notes: |
+    Moved out of the text (2026-12-07), for a future version:
+    More about that later.
 ---
 
 How to fix the WiFi? How to find a new phone for grandma?
@@ -49,5 +52,3 @@ We can morph these statements in a variety of useful ways. This is what makes fo
 1. If we build it like X, we have Z as a risk.
 
 Once we grasp this, we can move on to more complicated scenarios. We can flesh out what a better outcome is. We can use this to do design in more complicated situations such as with more stakeholders. We can also use this to do more systematic troubleshooting.
-
-More about that later.

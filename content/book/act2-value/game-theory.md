@@ -7,7 +7,6 @@ aireview: strunk flow
 notes-closed:
     - "[x] Harvest is dun en bijna alles optioneel decoratie — geen must-fix items"
 notes: |
-    Loose end (shuffle 2026-12-07): "difference between cost and value ... profit or loss" does not hold; profit is price minus cost.
     Verplaatst vanuit units-notes/unit-24.md (2026-10-28). Al rijk en goed ontwikkeld;
     harvest (2 items) voegt alleen optionele sierteksten toe.
 
@@ -162,7 +161,7 @@ Think of email as an example of that.
 This is different from the cost structure of the provider.
 For the provider, the number of email accounts is not a cost driver.
 Instead the storage of mailboxes is, as well as the number of messages processed.
-This difference between cost and value based prices is taken up by the provider as profit or loss (as the case may be).
+This difference between cost and value-based prices is taken up by the provider as profit or loss (as the case may be).
 
 Setting prices like these can be complicated.
 One approach that works quite often is to consider pricing and consumption as a game.
@@ -196,4 +195,3 @@ And often, regulators step in to keep switching costs down, in order to protect 
 Phone number portability is an example regulatory move.
 
 We will dive into switching costs in a later unit.
-

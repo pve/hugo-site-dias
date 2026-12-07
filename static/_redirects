@@ -46,7 +46,8 @@
 /book/diginfra/cloudcomputing/  /book/act1-foundations/cloudcomputing/  301
 /book/change/control-feedback/  /book/act3-delegation/control-feedback/  301
 /book/risk/controls/  /book/act5-risk/controls/  301
-/book/diginfra/customer-service/  /book/act1-foundations/customer-service/  301
+/book/diginfra/customer-service/  /book/act1-foundations/promise-theory/  301
+/book/act1-foundations/customer-service/  /book/act1-foundations/promise-theory/  301
 /book/risk/darico/  /book/act5-risk/darico/  301
 /book/diginfra/deployment-diagrams/  /book/act1-foundations/deployment-diagrams/  301
 /book/change/dhcp-automation/  /book/act3-delegation/dhcp-automation/  301

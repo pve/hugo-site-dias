@@ -154,6 +154,7 @@ The key is to understand what the promises are that are being made and acquitted
 Let's turn our attention to an example in digital infrastructures: we want a new laptop.
 Again, this proceeds by making a request, in this case typically to a service desk.
 It is the exact same flow of messages, although there may be more detail involved and a paper or web form needs to be filled in.
+And a laptop is a bit more expensive than a cup of coffee. 
 
 In our example, we have humans trading with humans.
 But the same principles hold between humans and machines, machines and other machines, as well as between organizations and machines.
@@ -235,12 +236,8 @@ That reality can be about the physical world, as in our coffee example, or it ca
 It can also be about the information world, such as access rights to data, or control over a virtual server.
 
 The beauty of this is that we have a lean and unifying framework that ties together services, contracts, resources, control, human and machine communication.
-
-### Tool in automation
-
 Because we have this common language, we can now use this to describe an interaction process between humans, and then talk about how to automate that interaction.
 The agents can change from man to machine without the promises changing.
-We'll have some examples of that elsewhere.
 
 ### Contracting
 

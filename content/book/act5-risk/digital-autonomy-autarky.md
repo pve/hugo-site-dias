@@ -5,6 +5,9 @@ title: 'Digital autonomy: autarky'
 weight: 800
 aliases:
   - /posts/digital-autonomy-autarky.md
+notes: |
+    Moved out of the text (2026-12-07), for a future version:
+    One approach finds its roots in the prisoner's dilemma, which is the topic of an upcoming text.
 ---
 
 Implicit in many discussions on digital autonomy is the quest for "autarky", being completely independent from other actors, for example those actors whose objectives may be in conflict with ours.
@@ -22,7 +25,3 @@ It is therefore an illusion to think that any country can achieve total autonomy
 There isn't, and never will be, total autarky, and therefore there isn't, and never will be total digital autonomy.
 
 From that conclusion, where do we go, in order to protect what we deem valuable?
-
-One approach finds its roots in the prisoner's dilemma, which is the topic of an upcoming text.
-
-

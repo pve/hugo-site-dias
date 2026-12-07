@@ -4,6 +4,14 @@ draft: false
 title: 'Lean risk and economics'
 weight: 735
 notes: |
+    Moved out of the text (2026-12-07), for a future version:
+    In a future extension of this unit, we can discuss:
+    - actor analysis: we have two types of actors here: malicious actors and potential victims, but there are more actors
+    - self inflicted vulnerabilities such as misconfigurations
+    - the value streams for malicious actors
+    - the value stream for security researchers
+    - the value streams for security service providers
+    - why Zero Trust reduces the negative value of a vulnerability.
     Reordered 2026 (Act V flow review): moved from the risk-vocabulary cluster into the opschalen (scaling) cluster, now second in it — after Risk management at scale (70, GAP), before The Board Pitch (73).
     Needs an opening bridge from 70 just before it, not from the skills pair directly.
 ---
@@ -62,12 +70,3 @@ A proper and accessible software inventory therefore represents an investment th
 Then, fast forward through the value chain.
 How can we reduce the negative value of a vulnerability?
 One way is to reduce the damage potential through segmentation and similar Zero Trust techniques.
-
-In a future extension of this unit, we can discuss:
-
-- actor analysis: we have two types of actors here: malicious actors and potential victims, but there are more actors
-- self inflicted vulnerabilities such as misconfigurations
-- the value streams for malicious actors
-- the value stream for security researchers
-- the value streams for security service providers
-- why Zero Trust reduces the negative value of a vulnerability.

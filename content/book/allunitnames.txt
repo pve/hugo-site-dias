@@ -3,7 +3,6 @@ _index.md
 act1-foundations/_index.md
 act1-foundations/applications.md
 act1-foundations/cloudcomputing.md
-act1-foundations/customer-service.md
 act1-foundations/deployment-diagrams.md
 act1-foundations/digital-inf-ai.md
 act1-foundations/elements-of-digitalinfrastructures.md
