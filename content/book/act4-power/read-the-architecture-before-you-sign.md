@@ -6,13 +6,11 @@ weight: 555
 aliases:
     - /book/act5-risk/lawyers-need-understand-tech/
     - /book/act5-risk/new-skills-needed/
-notes: |
-    TODO, after the paragraph reorder of 2026-12-07:
-    - Edit into one text (~600-700 words).
-    - Bridge from governance-example: the escalation ladder ends here, between companies there is only a contract arranged in advance.
-    - "Little new technology" follows the patching question; check the lead-in.
-    - "Non-technical people must understand" still occurs more than once (the contracts paragraph and the one before Clemenceau).
 notes-closed:
+    - "[x] Edited into one text (author, 2026-12-07)"
+    - "[x] Bridge from governance-example: no single CEO, CIO or CTO controls the whole supply chain"
+    - "[x] Lead-in to the new technology: cloud mainly repackages existing technology"
+    - "[x] Repeated \"non-technical people must understand\" reasoning removed"
     - "[x] \"This is important\" after the CCSK sentence became \"A common framework is important\""
     - "[x] CCSK stays; written out in full and linked to the CSA page"
     - "[x] No forward pointer to the AI units at the close: it would compete with the Clemenceau quote; the AI units can refer back here"
@@ -42,13 +40,13 @@ notes-closed:
 ---
 
 Cloud distributes responsibility for IT services across an IT supply chain.
+There is no longer a single CEO, CIO, or CTO, who controls its entirety.
 This supply chain is composed of independent providers. This implies that, where providers are mature, the **technical boundaries** are matched by organizational and **contractual boundaries**. This is new, we did not have that before the digital revolution.
 Amazon calls this the **shared** responsibility model for cloud security.
 I would simplify that as:  _what do I do, and what do you do_? For example, who is responsible for patching the Operating System in an IaaS service model?
 
-Cloud computing, in my opinion, does not have that much new technology. Most of the technology we have today was already in existence before the advent of cloud computing.
-
-Technologies such as APIs and federated identity management are newer, and allow the cloud to be made up of a lot of collaborating independent companies. This helps create an IT supply chain.
+Cloud is mainly a way of repackaging existing technology.
+Technologies such as APIs and federated identity management, however, are newer, and allow the cloud to be made up of a lot of collaborating independent companies. This helps create an IT supply chain.
 Your average company has hundreds of SaaS suppliers who in turn use hundreds of other cloud companies to help them deliver their services.
 
 ### Beyond the company boundary
@@ -56,12 +54,11 @@ Your average company has hundreds of SaaS suppliers who in turn use hundreds of 
 The new thing that cloud computing brings is sharing between independent companies, interconnecting different, independent providers and automating that. The whole technology architecture now spans the IT supply chain.
 This has big governance and security implications. For example, when that collaboration or isolation fails, we cannot escalate these problems to our own CTO or CIO to resolve them. These problems are not confined to a single company anymore. They have to be resolved *between* companies.
 
-Contracts need to fix the allocation of responsibilities, otherwise it is not enforceable. But, who is going to check those contracts? Who needs to make sure that the contracts actually specify those tasks, specify who needs to do them, and specify how to monitor and enforce that. That is a job for procurement and legal, typically.
-Because of that, these people (in this case: procurement and legal) need to understand what the service is. And they need to understand which (technical) tasks are not part of that service.
+Contracts need to fix the allocation of responsibilities, otherwise it is not enforceable. But, who is going to check those contracts? Who needs to make sure that the contracts actually specify those tasks, specify who needs to do them, and specify how to monitor and enforce that. That is a job for procurement, service management, and legal, typically.
+And they need to understand which (technical) tasks are not part of the service being contracted.
 
 The technical collaboration between companies will only work with proper contracts and management processes.
 This can be set up in advance, instead of figuring out how it works later, as is so common inside an enterprise.
-And the people whose competence is to review these contracts and set up the service management processes therefore must understand how the technology enables that collaboration.
 That is why technology architecture and understanding of technical interfaces is so important for less technical people. And that is also why it can be hard.
 The [Certificate of Cloud Security Knowledge (CCSK)](https://cloudsecurityalliance.org/education/ccsk) focuses specifically on how cloud technology architecture has an impact on cloud management, in particular on cloud risk management, and that makes it a great tool for building effective cloud adoption teams spanning diverse disciplines.
 
