@@ -228,12 +228,16 @@ But when the redesign was done, we more than tripled our development speed.
 That three months repaid for itself very quickly.
 
 The switch is costing you time and money upfront in a variety of ways, which you can analyze and estimate by following the points mentioned earlier.
-The benefits come later, and they can be analyzed with the principles in [Why the deal was good](/book/act2-value/), such as [process improvements](/book/act2-value/value-in-process-improvement/) and better control.
+The benefits come later, and they can be analyzed with the principles mentioned elsewhere, such as [process improvements](/book/act2-value/value-in-process-improvement/), [automation](/book/act3-delegation/automation-business-case/), and better control.
 
 Understanding and lowering switching cost gives you power over your suppliers, because it can act as a [deterrent](/book/act5-risk/digital-autonomy-controls/) to their
 ambitions to raise prices.
 
 ### Switching costs are inherent in automation
+
+Lock-in is unavoidable, we can only attempt to reduce it,
+and make sure that brings benefits.
+This is true for providers, but also for technology choices that are made for on-premises deployment.
 
 We don't just lock ourselves into specific providers.
 As individuals, companies, and even society as a whole, we are locked into the technology of automation itself.

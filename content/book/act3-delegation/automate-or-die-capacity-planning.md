@@ -40,16 +40,6 @@ We also need automatic "backup/ archive and restore" of cloud resources, so that
 Naive business people will have quite a shock when they still have slowness issues when running in giant clouds, when their applications are not engineered to succeed in the method they are deployed. Examples of these include single-threaded applications, chatty applications over long network distances, and architectures with locking/latching issues. These will still have poor performance in the biggest cloud in the world.
 The truth is we will still need development and testing in the cloud world, and check up on performance.
 
-**Peter** : The CMG community has a lot of technical deep dive experts, and they have taken to analyzing server virtualization in great detail. What where the most important lessons that you picked up from these presentations?
-
-**Ron** : The depth and complexity of issues covered in many sessions on VMware really made me wish that we sent more VMware resources to the CMG conference. In a nutshell:
-We should be at the most recent versions, as the performance and scheduling losses on older ones sometimes exceed 30% or more of the physical machine's resources.
-One particularly surprising item was that when current VMware has a 4 VCPU "guest" that is in a computable state, it waits to schedule it until all 4 CPUs are simultaneously free. More scarily, 8 VCPU guests wait to be scheduled until all 8 are free simultaneously. That means that there can be lots of waiting on relatively lightly loaded machines, say if there is a CPU loop in another guest slice. Since we have so many 8 VCPU mail systems, this really gave me the willies. We need to dig deeper on these and determine the performance losses this may be causing for us.
-
-**Peter** : What other policies come out of these experiences that you want to suggest to your IT management?
-
-**Ron** : VMware still takes some measurable amount of resources/overhead, and we really should avoid VMware for servers of any significant continuous consumption. We need to set a corporate policy for maximum usage allowed to be virtualized.
-
 **Peter** : Thanks ever so much Ron, is there any place online where people can go to get to know more about this stuff?
 
 **Ron** : [Join CMG](<http://www.cmg.org/>) and get to the conferences.

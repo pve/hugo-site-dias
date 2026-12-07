@@ -4,8 +4,8 @@ draft: false
 title: 'Why we signed the cloud deal'
 weight: 190
 notes-closed:
-    - "[x] Oude unit-19-content (Kaminski capacity-planning interview) al verplaatst naar unit 72a (act5-risk/automate-or-die-capacity-planning.md) — niet hier herhaald"
-    - "[ ] Titel front matter ('Why we signed the cloud deal') nooit herzien tegen alternatief 'The Solvency II Deadline' — laag prioriteit, nog open"
+    - "[x] Oude unit-19-content (Kaminski capacity-planning interview) verplaatst naar act3-delegation/automate-or-die-capacity-planning.md (voorheen unit 72a in Act V, sinds 2026-12-02 in Act III) — niet hier herhaald"
+    - "[x] Titel besloten 2026-12-07: blijft 'Why we signed the cloud deal' (alternatief 'The Solvency II Deadline' verworpen)"
     - "[ ] Geen gedramatiseerde onenigheid binnen Aegon's eigen negen-rollen governance-team — grootste resterende zwakte tegen act-these 'mensen die er echt voor verantwoordelijk zijn'"
     - "[ ] Geen kostencijfer voor Aegon's kant van de deal (enige cijfer is Bitbrains' eigen SOC2-onderhoudskosten) — bevestigd afwezig in bronmateriaal, geen schrijffout"
     - "[ ] 'Waarom niet'-wrijving (DNB) is generieke marktkleur, niet aan Aegon zelf bevestigd"
