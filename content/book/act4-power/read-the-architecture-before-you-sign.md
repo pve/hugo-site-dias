@@ -39,6 +39,11 @@ notes-closed:
     - "[x] Older note (new skills): Order vs. 72c — opgelost 2026-11-12: weights bevestigen de kandidaat-volgorde (72c = lawyers-need-understand-tech.md, weight 732, staat al vóór dit unit, weight 733)."
 ---
 
+The corporate lawyer in my cloud security course was stuck.
+He knew he had to understand it better, but could not get his head
+around the technical link between companies.
+How did that map to the contracts he was negotiating?
+
 Cloud distributes responsibility for IT services across an IT supply chain.
 There is no longer a single CEO, CIO, or CTO, who controls its entirety.
 This supply chain is composed of independent providers. This implies that, where providers are mature, the **technical boundaries** are matched by organizational and **contractual boundaries**. This is new, we did not have that before the digital revolution.
@@ -62,7 +67,7 @@ This can be set up in advance, instead of figuring out how it works later, as is
 That is why technology architecture and understanding of technical interfaces is so important for less technical people. And that is also why it can be hard.
 The [Certificate of Cloud Security Knowledge (CCSK)](https://cloudsecurityalliance.org/education/ccsk) focuses specifically on how cloud technology architecture has an impact on cloud management, in particular on cloud risk management, and that makes it a great tool for building effective cloud adoption teams spanning diverse disciplines.
 
-A common framework is important. Insufficient understanding delays the whole assessment process, and reduces its quality. As one of my course participants, a legal person, once said:
+A common framework is important. Insufficient understanding delays the whole assessment process, and reduces its quality. As my lawyer student put it:
 
 > When I go into a conversation with a cloud provider I have time for let's say 10 questions. If all these questions go to understanding basic cloud terminology and technology, I have missed the opportunity to talk about the real risk and opportunity for our company.
 
