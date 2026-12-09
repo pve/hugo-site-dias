@@ -20,8 +20,11 @@
 /book/cases/page/*     /book/                   301
 
 # act-opener.md -> actN-opener.md rename (2026-08-06, "openers" commit)
-/book/act2-value/act-opener/       /book/act2-value/act2-opener/       301
-/book/act3-delegation/act-opener/  /book/act3-delegation/act3-opener/  301
+/book/act1-foundations/act-opener/  /book/act1-foundations/            301
+/book/act2-value/act-opener/       /book/act2-value/                   301
+/book/act2-value/act2-opener/      /book/act2-value/                   301
+/book/act3-delegation/act-opener/  /book/act3-delegation/              301
+/book/act3-delegation/act3-opener/ /book/act3-delegation/              301
 /book/act4-power/act-opener/       /book/act4-power/                   301
 /book/act4-power/act4-opener/      /book/act4-power/                   301
 /book/act5-risk/act-opener/        /book/act5-risk/                    301
@@ -109,4 +112,5 @@
 /book/value/value-of-information/  /book/act2-value/value-of-information/  301
 /book/risk/what-is-trust/  /book/act3-delegation/what-is-trust/  301
 /book/risk/who-suffers/  /book/act5-risk/who-suffers/  301
-/book/diginfra/why-you-should-read/  /book/intro/why-you-should-read/  301
+/book/diginfra/why-you-should-read/  /book/intro/  301
+/book/intro/why-you-should-read/  /book/intro/  301
