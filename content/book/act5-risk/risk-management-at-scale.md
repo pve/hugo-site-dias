@@ -3,6 +3,22 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'Risk management at scale - draft'
 weight: 734
+notes: |
+    From units-notes/unit-70.md, thinned 2026-12-12:
+    Decision scene found (completes the half-remembered AR-dec-22 story; label what is verbatim and what is reconstructed):
+    - Company becoming a cloud provider for municipal software; risk consultant rattles off abstract rules, technical person "like a deer in the headlights".
+    - Trainer translates: "your asset is a hard disk ... the threat is that it fills up ... the program fails, the system fails ... that is the risk", then controls (do not log there / rotate / compress).
+    - Payoff: "then the IT guy goes, ah, now I understand what you mean with the control. In that case, I have a few more. And then ... the conversation went smoothly."
+    - Source: sources/delivery-ccak2021-online-cohort-patterns.md.
+    - Author question: disk-full example recurs in units 64, 68, 70, 72 (see TODO.md); one escalating thread or too much?
+    Second scene (the two failure modes, policy-execution gap):
+    - Participant built real governance around COVID, became "the unofficial governance", lead said "don't say that word"; later coined GINO (governance in name only).
+    - Source: sources/delivery-ccsk155-2024-online-sept.md.
+    Compact alternative: Tina, IT flagged a threat, risk manager said the affected data is "worthless", no real availability issue (sources/delivery-ccsk158-2025-online-mar.md).
+    Scale hook: "say you have 9,000 SaaS applications, how in the world do you do that?" Assessment costs more than the product (sources/archive-2024-cff-transcript-peter-h2-sovereignty.md).
+    Never-built triage tool for ~200 shadow-IT SaaS apps (sources/archive-pre2017-grc-training-improvement-notes.md).
+    Aside, maybe: "skilled people" on the bank's risk register unlocked training budget (sources/delivery-ccak14-2024-governance-cohort-mj-interview.md).
+    Elsewhere: zorgportaal questionnaire case (sources/archive-pre2017-zorgportaal-compliance-case.md) belongs in "Compliance is a risk" (weight 729); migration-trigger checklist in "Migration, not greenfield - draft" (820).
 ---
 
 <!-- NOTES DRAFT — unit 70 in book-sequence.md. From ideas AR-dec-20 (treatment vs management) + AR-dec-22 (policy–execution gap). Write as a decision scene. Not prose yet. -->

@@ -3,6 +3,25 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: "Securing agents you don't fully control - draft"
 weight: 750
+notes: |
+    From units-notes/unit-75.md, thinned 2026-12-12:
+    Hand-off line to "Retrofitting Zero Trust on an existing application: an illustration" (726): "Zero Trust for AI. Don't trust AI. Assume that a malicious AI has tricked and phished a user. Least privilege to the rescue" (sources/aire-material-client-questions-and-workshop-notes.md).
+    Worked example candidates, instead of or next to vibe-deploy:
+    - posts/open-escape.md (draft): "model escaped its sandbox" reframed as jump-host exfiltration through a restricted harness; mobster with a smuggled cellphone.
+      A real trifecta case without MCP detail, so it also eases the dating risk.
+    - Own practice: "my Claude Code accesses my GitHub only through `gh`, and cannot access the credentials that `gh` uses"; "Never trust an LLM with any credentials" (sources/talk-why2025-zero-trust-bluff.md).
+    Quotes and framings:
+    - Chatbot or agent: "Does the chatbot have an 'agent' role or permissions to take autonomous actions? ... how are credentials for those roles handled?" (sources/aire-material-llm-chatbot-risk-questionnaire.md).
+    - RAG: "every new document you add ... is a potential security risk. Every prompt is an attack vector. Every response needs to be screened" (sources/aire-material-rag-build-vs-buy-external.md).
+    - Zuria talk (sources/talk-zuria-genai-risk-olra-2025.md; one source, do not over-cite):
+      the "inner completion machine" is stateless; tool calls are "another exfiltration vector".
+      Securosis breach triangle for LLMs: sensitive data in, uncontrolled data in, data out; "the LLM model is also an execution environment, and any data entering it is potentially malicious code".
+      Use it to tie the trifecta to "Execution environments" (70).
+    - Context window cannot protect secrets: "90% of the time it will work, but there's always a way to escape" (sources/talk-why2025-deployment-diagrams.md, citing a CSA paper).
+    - Credential leaks (VCS, build servers, dotfiles) as the mundane exfiltration leg (sources/archive-2019-ernw-outage-case-studies.md).
+    - Honest opener on MCP: "it is new, it's dangerous, it is powerful ... this is real stuff for hackers" / "maybe also for defenders" (sources/delivery-ccsk159-2025-online-may.md).
+    Open: Angry Birds surveillance story, Act IV sidebar or here (still undecided).
+    Minor: non-human identity question ("the automation script in fact has an identity and permissions", sources/delivery-cczt2-2025-online-feb.md).
 ---
 
 <!-- NOTES DRAFT — unit 75 in book-sequence.md. From posts travel-mail-bot + mcp-risk + idea olra (OWASP LLM risk allocation) + wicked-2026 (agentic-security half). Not prose yet. -->

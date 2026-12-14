@@ -3,6 +3,16 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'What kind of agent is this? draft'
 weight: 440
+notes: |
+    From units-notes/unit-44.md, thinned 2026-12-12:
+    Centerpiece quote (the loop bounds autonomy): "no independent intelligence outside human intelligence... always controlled by some user... intelligence amplification... a thousand times zero is still zero"; closing hook "you won't be replaced by an AI, but by somebody who knows how to use an AI". Source: sources/delivery-ccsk155-2024-online-sept.md
+    Attention analogy (for the attention section): LLM is "a statistical engine... limited attention span... almost like humans". Source: sources/delivery-aire1-2025-online-march.md
+    One worked agent scene, pick one only: home-network MCP (UniFi lookup, then Nmap port scan of the raspberries) or user -> orchestrator -> LLM walkthrough where risk rises once tools can read/change Gmail. Sources: sources/delivery-ccsk159-2025-online-may.md, sources/delivery-thenewdigital-2025.md
+    Metaphor for the practical test: "an additional consultant to offload work to". Source: sources/delivery-ccsk159-2025-online-may.md
+    Scoping rule: separate what is new about agents from what was always true of delegated actors. Source: sources/timeless-orientation-ccsk-v5.md
+    Maybe: Terraform AI-review exercise (model hedges on line numbers), better in "What about AI risks?" (740). Source: sources/misc-csw-cloud-security-workshop-modules.md
+    Maybe: arXiv:2412.04984 "Scheming Agentic AI", read before engaging with scheming claims. Source: sources/casa-teachable-comments-2025.md
+    Maybe: LaMDA "AI requested a lawyer" as one-line opener on the confusion. Source: sources/delivery-ccsk157-2025-online-jan.md
 ---
 
 <!-- NOTES DRAFT — unit 44 in book-sequence.md. Condenses posts what-is-an-agent + agent-self-aware; candidate to absorb the intell-is-attention idea stub. Not prose yet. -->

@@ -4,6 +4,11 @@ draft: true
 title: 'It has been done: existence proofs  - draft'
 weight: 815
 notes: |
+    From units-notes/unit-81a.md, thinned 2026-12-12:
+    Candidate: Dutch higher-ed IT cooperative, pan-European joint tender (~40 countries), shared DPIA-aware conditions (sources/archive-2024-cff-transcript-michel-wets.md). Second aggregation story next to Haven/Common Ground, or a one-liner.
+    Idea for closing pattern: trust as fourth ingredient. Big three have marketing as scale benefit; small sovereign providers build credibility alone, "no collective"; fix = shared "keurmerk" (sources/archive-2024-cff-transcript-peter-h2-sovereignty.md).
+    Zero Trust numbers (On2IT ~180 environments, Lloyds 800 apps/10,000 devices, US Air Force seven goals): not existence proofs of market-organizing; belong in "Retrofitting Zero Trust on an existing application: an illustration" (726) (sources/cczt-material-*.md).
+    Counterpoint only if wanted: 2011 Japan earthquake made cloud look more resilient (sources/oudemeuk-manila-typhoon-cloud-resilience.md); cuts against this unit's thesis.
     Own harvest (units-notes/unit-81a.md) flagged the Dutch government
     "Standaard Platform"/"Centraal Aansluitpunt" cloud-broker deployment
     (named participants: Rijkswaterstaat, DUO, Ministerie van Financien,

@@ -3,6 +3,12 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'The toolbox - draft'
 weight: 865
+notes: |
+    From units-notes/unit-86a.md, thinned 2026-12-12:
+    CCSK exam logistics (open book, two attempts, 90 min, multiple choice; sources/delivery-ccsk79-2018-oslo-prep-session-audio.md): not toolbox material; better as a Q&A box elsewhere.
+    Page 3: check whether "Control through feedback loops" (360) gained the `ls -l` OHDA worked example flagged earlier.
+    Page 5 deterrence line is sourced from "Digital autonomy: controls" (810) and this book's migration unit (820); confirmed.
+    Pages 1-4 sourcing unverified: confirm each referenced unit against the live files when assembling.
 ---
 
 <!-- NOTES DRAFT — unit 86a in book-sequence.md. The literal toolbox appendix: one page per act, usable standalone. Mostly assembly from existing units; write last. Not prose yet. -->

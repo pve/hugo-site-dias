@@ -4,6 +4,8 @@ draft: true
 title: 'Organizing markets for digital services (draft)'
 weight: 830
 notes: |
+    From units-notes/unit-83.md, thinned 2026-12-12:
+    Epigraph or closing line: "Standardized service leads to lower cost and better quality" (sources/oudemeuk-three-obstacles-cloud-adoption.md).
     Loose end (shuffle 2026-12-07): possible move to Act IV after dig-autonomy-plays; decide once there is prose.
 ---
 

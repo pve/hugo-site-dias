@@ -3,6 +3,15 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'Migration, not greenfield - draft'
 weight: 820
+notes: |
+    From units-notes/unit-82.md, thinned 2026-12-12:
+    Quote: "Application migration is basically just disaster recovery in slow motion... even if it's in slow motion, it's still a disaster. Who's witnessed an application migration that worked completely according to plan?" Recurs in three deliveries (sources/delivery-ccsk2021-online-cohort-patterns.md, CCAK6/CCAK9). Fits migration mechanics and parallel running.
+    Quote: "If there is no business reason to move your application to the cloud, then don't do it" and "never seen a positive business case for moving an application unchanged to a new platform" (sources/oudemeuk-omkatten-why-not-move-your-application-to-the-cloud.md, sources/oudemeuk-why-not-move-to-cloud.md).
+    Use as the general rule next to the DiNum worked numbers in "The board pitch - draft" (736); minimum driver is a forced platform/version upgrade.
+    Migration task checklist: partner, contracts (feasible above a couple of dozen seats), identity/SSO across AD/LDAP and several clouds, app-store policy, migrate, decommission old fileservers, retrain users (sources/oudemeuk-move-to-google-apps-o365.md).
+    Change drivers checklist: severe functionality shortage, user-base growth, broader/mobile access, risky or absent disaster recovery (same omkatten source).
+    Contrast only: "cloud-native" apps (analytics on data already there, Xerox CloudPrint); primary home "Multiple ways to go cloud" (280).
+    Still open: DiNum cost/saving figures live in TODO.md; the 2.5M-workplaces figure needs a source.
 ---
 
 <!-- NOTES DRAFT — unit 82 in book-sequence.md; chapter already specified in TODO.md ("chapter on change — migration, not greenfield"). Not prose yet. Renumbered 2026-08-02 from unit 83 (Act V flow review — swapped with organising-markets, now unit 83). -->

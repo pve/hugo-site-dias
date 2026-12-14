@@ -3,6 +3,15 @@ date: '2026-07-23T00:00:00Z'
 draft: true
 title: 'The profession changes - draft'
 weight: 450
+notes: |
+    From units-notes/unit-45.md, thinned 2026-12-12:
+    Opening/centerpiece: 92-year-old retired engineer builds church-reservation app via AI coding agent in 1-2 days, three-layer role-based access; "successful because he was an engineer and applied solid engineering principles". Source: sources/delivery-ccsk160-2025-online-jul.md
+    Engine-room example: Google Jules (plan, approve, 10-20 min autonomous); "dat klinkt scary. Dat is ook scary"; productivity claims 10-40% vs "20% of my time is coding"; "I wouldn't have started without it" = doing what you could not before, not same things faster. Source: sources/delivery-thenewdigital-2025.md
+    Hook question: "What will security guys have to do with AI in 10 years when they can do a year's work in 10 minutes..." Source: sources/delivery-ccsk2024-online-cohort-patterns.md
+    Analogy: travel agents eliminated by self-booking, same for IT layer. Own story: 2015 near-quitting (EUR 30,000 advisory vs EUR 10,000 budget, pivot to training). Role-by-role skill audit (mail admin, ERP, DBA, storage, developer, PM) for Maria's exercise. Source: sources/archive-pre2017-career-obsolescence-essays.md
+    Closing frame: know the nuts and bolts / control risks / control vendors / know where you fit. Also fits "Read the architecture before you sign" (555). Source: sources/misc-signature-speech-2016-2017.md
+    Maybe: DevSecOps matured from novelty to standard in one hype cycle (sources/timeless-orientation-ccsk-v5.md); deliberate practice, link with "Control through feedback loops" (360) (sources/misc-independent-units-ohda-method.md); digital natives' unconscious competence, aside on training next generation (sources/archive-2021-22-exec-briefing-strategic-issues.md).
+    Open: DevOps-failure-pitfalls question belongs in "The automation business case" (370), source sources/misc-ccsk-overview-webinars-chat.md.
 ---
 
 <!-- NOTES DRAFT — unit 45 in book-sequence.md. Condenses posts ai-coding-age + ai-code-software + vibe-coding-real; supporting sources ai-nocode, monkey-coding, real-app-with-ai. Not prose yet. -->
