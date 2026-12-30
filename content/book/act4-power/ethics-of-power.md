@@ -4,6 +4,9 @@ draft: false
 title: 'The moral necessity of talking about power'
 description: "Power has a bad reputation, but no group survives without exercising it — from combat leadership to IETF standards, understanding it precedes resisting abuse."
 weight: 500
+notes: |
+    Idea (author, 2026-12-15): It is a truth universally acknowledged, that a stakeholder in possession of great powers, will find a need to abuse them. (after Austen, Pride and Prejudice).
+    Fits right before "when it comes to power abuse, we still need to understand the power". Keep power as necessary first, so the line does not read as cynicism.
 ---
 For many people, the word power has a negative connotation.
 They'd rather avoid using power altogether.

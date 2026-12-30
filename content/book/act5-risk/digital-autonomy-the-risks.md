@@ -3,6 +3,9 @@ date: '2026-05-13T00:00:00Z'
 draft: false
 title: 'Digital autonomy: the risks'
 weight: 790
+notes: |
+    Idea (author, 2026-12-15): It is a truth universally acknowledged, that a stakeholder in possession of great powers, will find a need to abuse them. (after Austen, Pride and Prejudice).
+    Could open the argument that controls are arranged in advance rather than trusting good behavior; ties in with the deterrent idea in "Digital autonomy: controls" (810). The claim is universal: needs support, or clear irony.
 ---
 
 Many people think we are overly dependent on big tech, and we should be more autonomous and sovereign.
@@ -16,6 +19,8 @@ At risk is our power to decide which data flows where, a power exercised through
 control over digital infrastructures such as cloud and social media.
 The risk,
 then, is what happens when that power sits with someone else.
+
+For it is a truth universally acknowledged, that a stakeholder in possession of great powers, will find a need to abuse them.
 
 I start by asking these questions.
 
